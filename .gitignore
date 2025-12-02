@@ -1,42 +1,57 @@
-# -------------------------------------------------------------------------
-# 1. Environnement Virtuel
-# -------------------------------------------------------------------------
-.venv/
-venv/
-env/
-
-# -------------------------------------------------------------------------
-# 2. Fichiers Compilés / Cache
-# -------------------------------------------------------------------------
+# Fichiers Python
 __pycache__/
-*.pyc
-*.pyd
+*.py[cod]
+*$py.class
 *.so
-.mypy_cache/
-.pytest_cache/
-
-# -------------------------------------------------------------------------
-# 3. Distribution et Paquetage
-# -------------------------------------------------------------------------
-dist/
+.Python
 build/
-*.egg
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
 *.egg-info/
+.installed.cfg
+*.egg
 
-# -------------------------------------------------------------------------
-# 4. Spécifique à l'IDE (Exemple avec VS Code)
-# -------------------------------------------------------------------------
+# Environnements virtuels
+venv/
+ENV/
+env/
+.venv
+
+# Base de données SQLite
+*.db
+*.sqlite
+*.sqlite3
+
+# Fichiers de configuration sensibles
+config.json
+
+# Fichiers IDE
 .vscode/
+.idea/
+*.swp
+*.swo
+*~
 
-# -------------------------------------------------------------------------
-# 5. Données Sensibles
-# -------------------------------------------------------------------------
-*.env
-.env.*
-config.local.py  # ou tout autre fichier de configuration locale
+# Modèles de reconnaissance faciale (trop gros pour GitHub)
+*.dat
 
-# -------------------------------------------------------------------------
-# 6. Spécifique au Système d'Exploitation (OS)
-# -------------------------------------------------------------------------
+# Fichiers système
 .DS_Store
 Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Images temporaires
+*.tmp
+temp/
